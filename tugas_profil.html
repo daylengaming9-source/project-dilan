@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Universitas Pamulang</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+      background-color: lightcyan;
+    }
+
+    header {
+      text-align: left;
+    }
+
+    header img {
+      width: 180px;
+    }
+
+    h1 {
+      margin-bottom: 0;
+    }
+
+    h3 {
+      margin-top: 0;
+      font-style: italic;
+      color: gray;
+    }
+
+    nav {
+      background-color: white;
+      text-align: center;
+      padding: 8px;
+      border-top: 2px solid blue;
+      border-bottom: 2px solid blue;
+      margin-bottom: 15px;
+    }
+
+    nav a {
+      text-decoration: none;
+      font-weight: bold;
+      color: navy;
+      margin: 0 15px;
+    }
+
+    section {
+      margin: 15px 0;
+    }
+
+    section h2 {
+      margin-bottom: 5px;
+    }
+
+    .highlight {
+      border: 2px solid orange;
+      background-color: lightyellow;
+      padding: 10px;
+      margin: 15px 0;
+      font-weight: bold;
+    }
+
+    footer {
+      margin-top: 20px;
+      font-size: 12px;
+    }
+
+    .nim-boxes {
+      display: flex;
+      margin-top: 10px;
+      gap: 5px;
+      align-items: center;
+    }
+
+    .nim-label {
+      font-weight: bold;
+      font-size: 18px;
+      margin-right: 10px;
+    }
+
+    .nim-box {
+      width: 40px;
+      height: 40px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      font-weight: bold;
+      font-size: 16px;
+    }
+
+    .nim-0 { background: red; }
+    .nim-1 { background: orange; }
+    .nim-2 { background: yellow; color: black; }
+    .nim-3 { background: purple; }
+    .nim-4 { background: deepskyblue; }
+    .nim-5 { background: pink; color: black; }
+    .nim-6 { background: black; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="https://i.ibb.co/nRbSPXj/logo.png" alt="Logo UNPAM">
+  </header>
+
+  <h1>UNIVERSITAS PAMULANG</h1>
+  <h3>SOLUTION FOR THE FUTURE</h3>
+
+  <nav>
+    <a href="#">BERANDA</a> |
+    <a href="#">PROFILE</a> |
+    <a href="#">KEGIATAN</a> |
+    <a href="#">FAKULTAS</a> |
+    <a href="#">KONTAK</a>
+  </nav>
+
+  <section>
+    <h2>SEJARAH</h2>
+    <img src="unpam.JPG" width="300px" height="150px" alt="Sample Atl" title="Contoh Gambar" style="border:10px solid black;">
+    <p>
+      Universitas Pamulang didirikan pada tahun 2000 oleh Yayasan Prima Jaya yang diketuai oleh Drs. Wayan. Namun karena ketidakmampuan Yayasan Prima Jaya dalam mengelola suatu Universitas, maka mereka mengalihkan kepemilikan dan pengelolaannya kepada Yayasan Sasmita Jaya pada awal tahun 2005. Setelah berganti manajemen, maka bergantilah pula tujuan yang ingin dicapai Universitas Pamulang.
+    </p>
+
+    <div class="highlight">
+      Tujuan dari yayasan Sasmita Jaya adalah mewujudkan suatu sarana pendidikan yang murah dan terjangkau oleh seluruh lapisan masyarakat tanpa melupakan kualitas dari pendidikan itu sendiri.
+    </div>
+
+    <p>
+      Oleh karena itu Universitas Pamulang selalu mengangkat tenaga pengajar dan staff administrasi yang berkompeten di bidangnya. Kampus juga melakukan pengembangan di bidang kurikulum yang disesuaikan dengan kebutuhan dunia kerja, sehingga seluruh lulusan Universitas Pamulang diterima dengan baik dalam dunia kerja. Selain itu untuk menunjang kegiatan perkuliahan, Universitas Pamulang telah menyediakan berbagai macam fasilitas seperti laboratorium dan perpustakaan. Dengan terselenggaranya pendidikan murah di Universitas Pamulang, kami selaku pihak Yayasan Sasmita Jaya berharap semua lapisan masyarakat di Indonesia dapat menikmati pendidikan di bangku kuliah. Dengan dididiknya seluruh lapisan masyarakat Indonesia maka secara otomatis tujuan institusi ini akan menurunkan tingkat kebodohan dan kemiskinan serta meningkatkan daya jual dan harga diri masyarakat Indonesia.
+    </p>
+  </section>
+
+  <section>
+    <h2>PEMUTAR AUDIO SEDERHANA</h2>
+    <audio controls autoplay loop muted>
+      <source src="helena.mp3" type="audio/mp3">
+      Browser Anda tidak mendukung pemutar audio.
+    </audio>
+  </section>
+
+  <section>
+    <h2>PEMUTAR VIDEO SEDERHANA</h2>
+    <video width="260" height="240" controls poster="friends.mp4">
+      <source src="friends.mp4" type="video/mp4">
+      Browser Anda tidak mendukung pemutar video.
+    </video>
+  </section>
+
+  <!-- Tambahan Data Pribadi -->
+  <section>
+    <h2>DATA PRIBADI</h2>
+    <p><b>Kelas:</b> 01SIFP006</p>
+    <p><b>Program Studi:</b> Sistem Informasi</p>
+    <p><b>Alamat:</b> Mulya Asri 2, RT23/RW09, KEL. Sukamulya, KEC. Cikupa, TANGERANG, BANTEN.</p>
+    <p><b>Asal Sekolah:</b> SMKN 1 KABUPATEN TANGERANG</p>
+    <p><b>Jurusan:</b> Teknik Pendingin dan Tata Udara</p>
+    <p><b>Email:</b> prananjad@gmail.com</p>
+    <p><b>Telepon:</b> 085811422620</p>
+
+    <div class="highlight">
+      "Selama saya masuk di sistem informasi, saya merasa banyak hal baru yang bisa dipelajari. Teman-temannya ramah, dosen juga cukup terbuka dan bisa diajak diskusi, saya berharap ke depannya bisa terus berkembang di bidang teknologi informasi dan makin paham cara penerapannya di kehidupan sehari-hari."
+    </div>
+  </section>
+
+  <footer>
+    created by <b>"Prananja Dylan adhinata"</b>, 251011700384
+  </footer>
+
+  <div class="nim-boxes">
+    <span class="nim-label">NIM :</span>
+    <div class="nim-box nim-2">2</div>
+    <div class="nim-box nim-5">5</div>
+    <div class="nim-box nim-1">1</div>
+    <div class="nim-box nim-0">0</div>
+    <div class="nim-box nim-1">1</div>
+    <div class="nim-box nim-1">1</div>
+    <div class="nim-box nim-7" style="background:brown;">7</div>
+    <div class="nim-box nim-0">0</div>
+    <div class="nim-box nim-0">0</div>
+    <div class="nim-box nim-3">3</div>
+    <div class="nim-box nim-8">8</div>
+    <div class="nim-box nim-4">4</div>
+  </div>
+
+</body>
+</html>
